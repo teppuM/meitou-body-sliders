@@ -1,0 +1,13 @@
+bin/
+obj/
+out/
+release/
+test/
+run/
+probe/
+renders/
+workshop/
+art/
+.claude/
+FEATURES.md
+__pycache__/

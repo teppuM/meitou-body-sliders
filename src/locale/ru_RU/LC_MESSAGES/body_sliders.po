@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Body Sliders"
+msgstr "Ползунки тела"
+
+msgid "The character's base body shape, shown live in the preview."
+msgstr "Базовая форма тела персонажа, видна сразу в предпросмотре."
+
+msgid "Body Sliders (In-World)"
+msgstr "Ползунки тела (в мире)"
+
+msgid "Applied live in the world (not shown in editor preview yet)."
+msgstr "Применяется в игровом мире (в предпросмотре редактора пока не видно)."
+
+msgid "Body Preset"
+msgstr "Тип фигуры"
+
+msgid "Custom / Sliders"
+msgstr "Своя / ползунки"
+
+msgid "Use the individual sliders below."
+msgstr "Используйте отдельные ползунки ниже."
+
+msgid "Slim"
+msgstr "Стройная"
+
+msgid "Leaner torso, limbs, and jaw."
+msgstr "Более худые торс, конечности и челюсть."
+
+msgid "Stout"
+msgstr "Плотная"
+
+msgid "A rounder midsection and gentle fullness."
+msgstr "Более округлая середина торса и лёгкая полнота."
+
+msgid "Portly"
+msgstr "Полная"
+
+msgid "A fuller midsection, heavier chest, fuller limbs."
+msgstr "Полнее середина торса, массивнее грудь, полнее конечности."
+
+msgid "Corpulent"
+msgstr "Тучная"
+
+msgid "A heavy midsection and full body."
+msgstr "Массивная середина торса и полное тело."
+
+msgid "Pear"
+msgstr "Груша"
+
+msgid "Heavier lower midsection, hips, rear, and thighs."
+msgstr "Тяжелее низ торса, бёдра, ягодицы и ляжки."
+
+msgid "Burly"
+msgstr "Крепкая"
+
+msgid "Broad shoulders, thick arms, heavy chest and midsection."
+msgstr "Широкие плечи, толстые руки, массивные грудь и середина торса."
+
+msgid "Midsection"
+msgstr "Середина торса"
+
+msgid "Lower Midsection"
+msgstr "Низ торса"
+
+msgid "Upper Midsection"
+msgstr "Верх торса"
+
+msgid "Chest / Bust"
+msgstr "Грудь"
+
+msgid "Shoulders"
+msgstr "Плечи"
+
+msgid "Rear / Seat"
+msgstr "Ягодицы"
+
+msgid "Waist / Hips"
+msgstr "Талия / бока"
+
+msgid "Thighs"
+msgstr "Бёдра"
+
+msgid "Calves"
+msgstr "Икры"
+
+msgid "Upper Arms"
+msgstr "Верх рук"
+
+msgid "Forearms"
+msgstr "Предплечья"
+
+msgid "Neck"
+msgstr "Шея"
+
+msgid "Jaw / Cheeks"
+msgstr "Челюсть / щёки"
+
+msgid "Hands & Feet"
+msgstr "Кисти и ступни"

@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Body Sliders"
+msgstr "体型滑块"
+
+msgid "The character's base body shape, shown live in the preview."
+msgstr "角色的基础体型，在预览中实时显示。"
+
+msgid "Body Sliders (In-World)"
+msgstr "体型滑块（游戏世界中）"
+
+msgid "Applied live in the world (not shown in editor preview yet)."
+msgstr "在游戏世界中生效（编辑器预览中暂不显示）。"
+
+msgid "Body Preset"
+msgstr "体型预设"
+
+msgid "Custom / Sliders"
+msgstr "自定义 / 滑块"
+
+msgid "Use the individual sliders below."
+msgstr "使用下方的各个滑块。"
+
+msgid "Slim"
+msgstr "苗条"
+
+msgid "Leaner torso, limbs, and jaw."
+msgstr "躯干、四肢和下颌更瘦。"
+
+msgid "Stout"
+msgstr "壮实"
+
+msgid "A rounder midsection and gentle fullness."
+msgstr "躯干中部更圆润，略显丰满。"
+
+msgid "Portly"
+msgstr "富态"
+
+msgid "A fuller midsection, heavier chest, fuller limbs."
+msgstr "躯干中部更饱满，胸部更厚实，四肢更粗。"
+
+msgid "Corpulent"
+msgstr "肥硕"
+
+msgid "A heavy midsection and full body."
+msgstr "躯干中部厚重，全身丰满。"
+
+msgid "Pear"
+msgstr "梨形"
+
+msgid "Heavier lower midsection, hips, rear, and thighs."
+msgstr "躯干下部、髋部、臀部和大腿更厚重。"
+
+msgid "Burly"
+msgstr "魁梧"
+
+msgid "Broad shoulders, thick arms, heavy chest and midsection."
+msgstr "宽肩、粗臂，胸部和躯干中部厚重。"
+
+msgid "Midsection"
+msgstr "躯干中部"
+
+msgid "Lower Midsection"
+msgstr "躯干下部"
+
+msgid "Upper Midsection"
+msgstr "躯干上部"
+
+msgid "Chest / Bust"
+msgstr "胸部"
+
+msgid "Shoulders"
+msgstr "肩部"
+
+msgid "Rear / Seat"
+msgstr "臀部"
+
+msgid "Waist / Hips"
+msgstr "腰部 / 髋部"
+
+msgid "Thighs"
+msgstr "大腿"
+
+msgid "Calves"
+msgstr "小腿"
+
+msgid "Upper Arms"
+msgstr "上臂"
+
+msgid "Forearms"
+msgstr "前臂"
+
+msgid "Neck"
+msgstr "颈部"
+
+msgid "Jaw / Cheeks"
+msgstr "下颌 / 脸颊"
+
+msgid "Hands & Feet"
+msgstr "手脚"

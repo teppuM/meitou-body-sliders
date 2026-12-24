@@ -1,0 +1,8 @@
+{
+  "id": "body_sliders",
+  "apiVersion": 9,
+  "version": "0.5.0",
+  "assemblies": ["BodySliders.dll"],
+  "entry": "BodySliders.BodySlidersMod",
+  "gameVersion": ">=0.36.0"
+}

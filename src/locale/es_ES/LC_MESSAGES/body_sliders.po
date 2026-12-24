@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Body Sliders"
+msgstr "Controles corporales"
+
+msgid "The character's base body shape, shown live in the preview."
+msgstr "La forma corporal base del personaje, visible en directo en la vista previa."
+
+msgid "Body Sliders (In-World)"
+msgstr "Controles corporales (en el mundo)"
+
+msgid "Applied live in the world (not shown in editor preview yet)."
+msgstr "Se aplica en el mundo (aún no se ve en la vista previa del editor)."
+
+msgid "Body Preset"
+msgstr "Figura predefinida"
+
+msgid "Custom / Sliders"
+msgstr "Personalizada / controles"
+
+msgid "Use the individual sliders below."
+msgstr "Usa los controles individuales de abajo."
+
+msgid "Slim"
+msgstr "Delgada"
+
+msgid "Leaner torso, limbs, and jaw."
+msgstr "Torso, extremidades y mandíbula más delgados."
+
+msgid "Stout"
+msgstr "Robusta"
+
+msgid "A rounder midsection and gentle fullness."
+msgstr "Torso medio más redondeado y algo de volumen."
+
+msgid "Portly"
+msgstr "Rolliza"
+
+msgid "A fuller midsection, heavier chest, fuller limbs."
+msgstr "Torso medio más lleno, pecho más pesado, extremidades más llenas."
+
+msgid "Corpulent"
+msgstr "Corpulenta"
+
+msgid "A heavy midsection and full body."
+msgstr "Torso medio pesado y cuerpo lleno."
+
+msgid "Pear"
+msgstr "Pera"
+
+msgid "Heavier lower midsection, hips, rear, and thighs."
+msgstr "Torso bajo, caderas, glúteos y muslos más pesados."
+
+msgid "Burly"
+msgstr "Fornida"
+
+msgid "Broad shoulders, thick arms, heavy chest and midsection."
+msgstr "Hombros anchos, brazos gruesos, pecho y torso medio pesados."
+
+msgid "Midsection"
+msgstr "Torso medio"
+
+msgid "Lower Midsection"
+msgstr "Torso bajo"
+
+msgid "Upper Midsection"
+msgstr "Torso alto"
+
+msgid "Chest / Bust"
+msgstr "Pecho / busto"
+
+msgid "Shoulders"
+msgstr "Hombros"
+
+msgid "Rear / Seat"
+msgstr "Glúteos"
+
+msgid "Waist / Hips"
+msgstr "Cintura / caderas"
+
+msgid "Thighs"
+msgstr "Muslos"
+
+msgid "Calves"
+msgstr "Pantorrillas"
+
+msgid "Upper Arms"
+msgstr "Brazos"
+
+msgid "Forearms"
+msgstr "Antebrazos"
+
+msgid "Neck"
+msgstr "Cuello"
+
+msgid "Jaw / Cheeks"
+msgstr "Mandíbula / mejillas"
+
+msgid "Hands & Feet"
+msgstr "Manos y pies"

@@ -25,13 +25,33 @@ internal static class BodyEditorHooks
         new("burly", "Burly") { Description = "Broad shoulders, thick arms, heavy chest and midsection." },
     ];
 
+    static readonly LookChoice[] DefinitionModeChoices =
+    [
+        new(MuscleOverride.ModeSkills, "From Skills") { Description = "Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts." },
+        new(MuscleOverride.ModeOff, "Off") { Description = "Turns off skill-driven muscle definition completely." },
+        new(MuscleOverride.ModeCustom, "Custom") { Description = "Locks muscle definition at the slider value below, regardless of skills." },
+    ];
+
+    static readonly LookChoice[] BulkModeChoices =
+    [
+        new(MuscleOverride.ModeSkills, "From Skills") { Description = "Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing." },
+        new(MuscleOverride.ModeOff, "Off") { Description = "Turns off skill-driven muscle bulk completely (neutral build)." },
+        new(MuscleOverride.ModeCustom, "Custom") { Description = "Locks muscle bulk at the slider value below, regardless of skills." },
+    ];
+
     /// <summary>
     /// The presets with their names and descriptions in the player's language (fixed for the process, so built once).
     /// </summary>
-    static LookChoice[] ShownPresets => s_shownPresets ??=
-        [.. PresetChoices.Select(c => c with { Caption = BodySlidersMod.Tr(c.Caption), Description = c.Description is { } d ? BodySlidersMod.Tr(d) : null })];
+    static LookChoice[] ShownPresets => s_shownPresets ??= TranslateChoices(PresetChoices);
+    static LookChoice[] ShownDefinitionModes => s_shownDefinitionModes ??= TranslateChoices(DefinitionModeChoices);
+    static LookChoice[] ShownBulkModes => s_shownBulkModes ??= TranslateChoices(BulkModeChoices);
 
     static LookChoice[]? s_shownPresets;
+    static LookChoice[]? s_shownDefinitionModes;
+    static LookChoice[]? s_shownBulkModes;
+
+    static LookChoice[] TranslateChoices(LookChoice[] choices) =>
+        [.. choices.Select(c => c with { Caption = BodySlidersMod.Tr(c.Caption), Description = c.Description is { } d ? BodySlidersMod.Tr(d) : null })];
 
     public static void Register(ModContext context)
     {
@@ -55,13 +75,56 @@ internal static class BodyEditorHooks
         yield return LookRow.Pick(EditorTab.Body, KeyPreset, BodySlidersMod.Tr("Body Preset"), ShownPresets, defaultPreset);
 
         string? activePreset = TryReadPresetId(ctx.Look, out var currentPreset) ? FindCanonicalPresetId(currentPreset) : null;
-        if (activePreset is not null && activePreset != "none")
+        if (activePreset is null || activePreset == "none")
+        {
+            foreach (var z in BodyProfile.Zones)
+            {
+                int defaultVal = ReadLegacySliderDefault(ctx.Look, z.Key);
+                yield return LookRow.Slider(EditorTab.Body, z.Key, BodySlidersMod.Tr(z.Label), BodyProfile.MinZone, BodyProfile.MaxZone, defaultVal);
+            }
+        }
+
+        if (ctx.Race.GetBool("is robot"))
             yield break;
 
-        foreach (var z in BodyProfile.Zones)
+        yield return LookRow.Header(EditorTab.Body, BodySlidersMod.Tr("Muscle Overrides"));
+        yield return LookRow.Text(EditorTab.Body, BodySlidersMod.Tr("Override how skills and strength change muscle lines and bulk."));
+
+        yield return LookRow.Pick(
+            EditorTab.Body,
+            MuscleOverride.KeyDefinitionMode,
+            BodySlidersMod.Tr("Muscle Definition"),
+            ShownDefinitionModes,
+            MuscleOverride.ModeSkills);
+
+        var muscle = MuscleOverride.ReadFromRecord(ctx.Look);
+        if (muscle.DefinitionMode == MuscleMode.Custom)
         {
-            int defaultVal = ReadLegacySliderDefault(ctx.Look, z.Key);
-            yield return LookRow.Slider(EditorTab.Body, z.Key, BodySlidersMod.Tr(z.Label), BodyProfile.MinZone, BodyProfile.MaxZone, defaultVal);
+            yield return LookRow.Slider(
+                EditorTab.Body,
+                MuscleOverride.KeyDefinitionPct,
+                BodySlidersMod.Tr("Definition Level"),
+                MuscleOverride.MinPct,
+                MuscleOverride.MaxPct,
+                MuscleOverride.DefaultCustomPct);
+        }
+
+        yield return LookRow.Pick(
+            EditorTab.Body,
+            MuscleOverride.KeyBulkMode,
+            BodySlidersMod.Tr("Muscle Bulk"),
+            ShownBulkModes,
+            MuscleOverride.ModeSkills);
+
+        if (muscle.BulkMode == MuscleMode.Custom)
+        {
+            yield return LookRow.Slider(
+                EditorTab.Body,
+                MuscleOverride.KeyBulkPct,
+                BodySlidersMod.Tr("Bulk Level"),
+                MuscleOverride.MinPct,
+                MuscleOverride.MaxPct,
+                MuscleOverride.DefaultCustomPct);
         }
     }
 

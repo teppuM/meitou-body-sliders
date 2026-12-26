@@ -152,14 +152,15 @@ static class BodyShaperNetwork
     }
 
     /// <summary>
-    /// The host's seat may shape anyone; another seat only its own faction's characters in squads it may control.
+    /// Local seat 0 may shape anyone, admins with NPC control may shape non-player characters, and any player seat may shape its own faction's
+    /// characters in squads it may control.
     /// </summary>
     static bool MayShape(World world, SimCommand command, CharacterId id)
     {
         if (world.Players.SeatOf(command) is not { } seat) return false;
         if (id.IsNone || !world.Characters.TryResolveNext(id, out int slot)) return false;
         if (world.Characters.Cold(slot) is not { } cold) return false;
-        if (seat.Id == 0) return true;
+        if (seat.Id == 0 || (!cold.IsPlayer && seat.ControlNpcs)) return true;
         return cold.Faction == seat.Faction.Index && seat.Faction.Roles.MayControl(cold.SquadId, seat.MemberKey);
     }
 

@@ -102,3 +102,48 @@ msgstr "Челюсть / щёки"
 
 msgid "Hands & Feet"
 msgstr "Кисти и ступни"
+
+msgid "Muscle Overrides"
+msgstr "Переопределение мышц"
+
+msgid "Override how skills and strength change muscle lines and bulk."
+msgstr "Переопределяет влияние навыков и силы на рельеф и массу мышц."
+
+msgid "Muscle Definition"
+msgstr "Рельеф мышц"
+
+msgid "Definition Level"
+msgstr "Уровень рельефа"
+
+msgid "Muscle Bulk"
+msgstr "Масса мышц"
+
+msgid "Bulk Level"
+msgstr "Уровень массы"
+
+msgid "From Skills"
+msgstr "От навыков"
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "Custom"
+msgstr "Своё"
+
+msgid "Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts."
+msgstr "Обычное поведение Kenshi: растёт с атлетикой, плаванием, ловкостью и боевыми искусствами."
+
+msgid "Turns off skill-driven muscle definition completely."
+msgstr "Полностью отключает рост рельефа мышц от навыков."
+
+msgid "Locks muscle definition at the slider value below, regardless of skills."
+msgstr "Фиксирует рельеф мышц на значении ползунка ниже, независимо от навыков."
+
+msgid "Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing."
+msgstr "Обычное поведение Kenshi: расширяет тело с ростом силы, оружейного и бронного дела."
+
+msgid "Turns off skill-driven muscle bulk completely (neutral build)."
+msgstr "Полностью отключает рост мышечной массы от навыков (нейтральное телосложение)."
+
+msgid "Locks muscle bulk at the slider value below, regardless of skills."
+msgstr "Фиксирует мышечную массу на значении ползунка ниже, независимо от навыков."

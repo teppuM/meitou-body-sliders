@@ -33,3 +33,18 @@ Forearms ¦ Предплечья ¦ Avant-bras ¦ Antebrazos ¦ 前臂
 Neck ¦ Шея ¦ Cou ¦ Cuello ¦ 颈部
 Jaw / Cheeks ¦ Челюсть / щёки ¦ Mâchoire / joues ¦ Mandíbula / mejillas ¦ 下颌 / 脸颊
 Hands & Feet ¦ Кисти и ступни ¦ Mains et pieds ¦ Manos y pies ¦ 手脚
+Muscle Overrides ¦ Переопределение мышц ¦ Remplacement musculaire ¦ Anulación muscular ¦ 肌肉覆盖
+Override how skills and strength change muscle lines and bulk. ¦ Переопределяет влияние навыков и силы на рельеф и массу мышц. ¦ Remplace l'effet des compétences et de la force sur la définition et le volume musculaires. ¦ Anula cómo las habilidades y la fuerza cambian la definición y el volumen muscular. ¦ 覆盖技能和力量对肌肉线条与肌肉体格的影响。
+Muscle Definition ¦ Рельеф мышц ¦ Définition musculaire ¦ Definición muscular ¦ 肌肉线条
+Definition Level ¦ Уровень рельефа ¦ Niveau de définition ¦ Nivel de definición ¦ 线条程度
+Muscle Bulk ¦ Масса мышц ¦ Volume musculaire ¦ Volumen muscular ¦ 肌肉体格
+Bulk Level ¦ Уровень массы ¦ Niveau de volume ¦ Nivel de volumen ¦ 体格程度
+From Skills ¦ От навыков ¦ Selon les compétences ¦ Según habilidades ¦ 跟随技能
+Off ¦ Выкл. ¦ Désactivé ¦ Desactivado ¦ 关闭
+Custom ¦ Своё ¦ Personnalisé ¦ Personalizado ¦ 自定义
+Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts. ¦ Обычное поведение Kenshi: растёт с атлетикой, плаванием, ловкостью и боевыми искусствами. ¦ Comportement normal de Kenshi : augmente avec l'athlétisme, la natation, la dextérité et les arts martiaux. ¦ Comportamiento normal de Kenshi: aumenta con atletismo, natación, destreza y artes marciales. ¦ 遵循剑士原版机制：随田径、游泳、敏捷和武术提升而增加。
+Turns off skill-driven muscle definition completely. ¦ Полностью отключает рост рельефа мышц от навыков. ¦ Désactive complètement la définition musculaire liée aux compétences. ¦ Desactiva por completo la definición muscular basada en habilidades. ¦ 完全关闭由技能带来的肌肉线条增长。
+Locks muscle definition at the slider value below, regardless of skills. ¦ Фиксирует рельеф мышц на значении ползунка ниже, независимо от навыков. ¦ Fixe la définition musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences. ¦ Fija la definición muscular al valor del control de abajo, sin importar las habilidades. ¦ 将肌肉线条锁定为下方滑块的数值，不受技能影响。
+Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing. ¦ Обычное поведение Kenshi: расширяет тело с ростом силы, оружейного и бронного дела. ¦ Comportement normal de Kenshi : élargit le corps avec la force, la forge d'armes et la forge d'armures. ¦ Comportamiento normal de Kenshi: ensancha el cuerpo con la fuerza, la forja de armas y la forja de armaduras. ¦ 遵循剑士原版机制：随力量、武器锻造和护甲锻造提升而变壮。
+Turns off skill-driven muscle bulk completely (neutral build). ¦ Полностью отключает рост мышечной массы от навыков (нейтральное телосложение). ¦ Désactive complètement le volume musculaire lié aux compétences (corpulence neutre). ¦ Desactiva por completo el volumen muscular basado en habilidades (complexión neutra). ¦ 完全关闭由技能带来的肌肉体格增长（中性体格）。
+Locks muscle bulk at the slider value below, regardless of skills. ¦ Фиксирует мышечную массу на значении ползунка ниже, независимо от навыков. ¦ Fixe le volume musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences. ¦ Fija el volumen muscular al valor del control de abajo, sin importar las habilidades. ¦ 将肌肉体格锁定为下方滑块的数值，不受技能影响。

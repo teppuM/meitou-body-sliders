@@ -71,6 +71,22 @@ static class ShaperState
         return -1;
     }
 
+    /// <summary>
+    /// Diagnostic summary of a character's muscle definition and bulk overrides and effective build values; empty for animals or robots.
+    /// </summary>
+    public static string MuscleSummary(CharacterId id)
+    {
+        if (s_snapshot is not { } snapshot) return "";
+        foreach (var c in snapshot.Characters)
+        {
+            if (c.Id != id) continue;
+            var look = c.DrawnLook();
+            if (c.Animal || MuscleOverride.IsRobot(look)) return "";
+            return MuscleOverride.ReadFromLook(look).FormatSummary(c.Build);
+        }
+        return "";
+    }
+
     static CharacterSummary? Summary(CharacterSnapshot c)
     {
         if (c.LastingId.IsNone) return null;

@@ -33,6 +33,7 @@ public sealed class BodySlidersMod : IMod
         BodyShaperSystem.Context = context;
         BodyLayer = context.AddLookBulges();
         LiveEditorShapes.Register(context);
+        MuscleBuildPatches.Register(context);
 
         context.AddSystem(ModId, _ => new BodyShaperSystem(), SystemAnchor.End);
         BodyShaperNetwork.Register(context);
@@ -51,7 +52,7 @@ public sealed class BodySlidersMod : IMod
             "Alias for 'body' (legacy prototype command name).",
             HandleCommand);
 
-        context.Log("Body Sliders 0.5.0 loaded.");
+        context.Log("Body Sliders 0.6.0 loaded.");
     }
 
     static string HandleCommand(ConsoleCommandContext cmd)
@@ -104,7 +105,11 @@ public sealed class BodySlidersMod : IMod
                 foreach (var cid in targets)
                 {
                     if (ShaperState.Find(cid) is { } s)
-                        lines.Add($"{s.Name} ({(s.Female ? "F" : "M")}): {s.Profile.SummaryLabel()} scale={s.Profile.ScalePct}% drawn={ShaperState.DrawnBulges(cid)}");
+                    {
+                        string muscle = ShaperState.MuscleSummary(cid);
+                        string suffix = string.IsNullOrEmpty(muscle) ? "" : " " + muscle;
+                        lines.Add($"{s.Name} ({(s.Female ? "F" : "M")}): {s.Profile.SummaryLabel()} scale={s.Profile.ScalePct}% drawn={ShaperState.DrawnBulges(cid)}{suffix}");
+                    }
                     else
                         lines.Add($"{cid}: not tracked yet");
                 }

@@ -7,6 +7,7 @@ Requires MeitouClient 0.36.0 or newer. The original Kenshi ignores this mod. It 
 ## Features
 - **Fourteen body zones:** midsection (three zones), chest, shoulders, seat, waist and hips, thighs, calves, upper arms, forearms, neck, jaw and cheeks, hands and feet, each from -10 (slimmer) to +25 (heavier). The chest zone uses the breast bones on women and chest fullness on men.
 - **Seven presets:** Vanilla, Slim, Stout, Portly, Corpulent, Pear and Burly.
+- **Muscle overrides:** separate per-character controls for Muscle Definition (skill-driven skin muscle lines) and Muscle Bulk (Strength and smithing body widening). Choose From Skills (normal Kenshi behavior), Off, or Custom with a 0 to 100 slider to lock a fixed level regardless of skills, while leaving starvation untouched.
 - **Live preview:** on MeitouClient versions with live editor body shapes, the preview reshapes as a slider moves. On older versions the shape appears once the character is in the world.
 - **Multiplayer:** the shape travels with the character's look, so every player sees it.
 - **Saves:** shapes save with the character. Animals and unedited characters are left alone.

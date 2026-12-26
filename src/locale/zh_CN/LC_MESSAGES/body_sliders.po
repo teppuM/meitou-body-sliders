@@ -102,3 +102,48 @@ msgstr "下颌 / 脸颊"
 
 msgid "Hands & Feet"
 msgstr "手脚"
+
+msgid "Muscle Overrides"
+msgstr "肌肉覆盖"
+
+msgid "Override how skills and strength change muscle lines and bulk."
+msgstr "覆盖技能和力量对肌肉线条与肌肉体格的影响。"
+
+msgid "Muscle Definition"
+msgstr "肌肉线条"
+
+msgid "Definition Level"
+msgstr "线条程度"
+
+msgid "Muscle Bulk"
+msgstr "肌肉体格"
+
+msgid "Bulk Level"
+msgstr "体格程度"
+
+msgid "From Skills"
+msgstr "跟随技能"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts."
+msgstr "遵循剑士原版机制：随田径、游泳、敏捷和武术提升而增加。"
+
+msgid "Turns off skill-driven muscle definition completely."
+msgstr "完全关闭由技能带来的肌肉线条增长。"
+
+msgid "Locks muscle definition at the slider value below, regardless of skills."
+msgstr "将肌肉线条锁定为下方滑块的数值，不受技能影响。"
+
+msgid "Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing."
+msgstr "遵循剑士原版机制：随力量、武器锻造和护甲锻造提升而变壮。"
+
+msgid "Turns off skill-driven muscle bulk completely (neutral build)."
+msgstr "完全关闭由技能带来的肌肉体格增长（中性体格）。"
+
+msgid "Locks muscle bulk at the slider value below, regardless of skills."
+msgstr "将肌肉体格锁定为下方滑块的数值，不受技能影响。"

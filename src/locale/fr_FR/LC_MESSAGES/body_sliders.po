@@ -102,3 +102,48 @@ msgstr "Mâchoire / joues"
 
 msgid "Hands & Feet"
 msgstr "Mains et pieds"
+
+msgid "Muscle Overrides"
+msgstr "Remplacement musculaire"
+
+msgid "Override how skills and strength change muscle lines and bulk."
+msgstr "Remplace l'effet des compétences et de la force sur la définition et le volume musculaires."
+
+msgid "Muscle Definition"
+msgstr "Définition musculaire"
+
+msgid "Definition Level"
+msgstr "Niveau de définition"
+
+msgid "Muscle Bulk"
+msgstr "Volume musculaire"
+
+msgid "Bulk Level"
+msgstr "Niveau de volume"
+
+msgid "From Skills"
+msgstr "Selon les compétences"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "Custom"
+msgstr "Personnalisé"
+
+msgid "Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts."
+msgstr "Comportement normal de Kenshi : augmente avec l'athlétisme, la natation, la dextérité et les arts martiaux."
+
+msgid "Turns off skill-driven muscle definition completely."
+msgstr "Désactive complètement la définition musculaire liée aux compétences."
+
+msgid "Locks muscle definition at the slider value below, regardless of skills."
+msgstr "Fixe la définition musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences."
+
+msgid "Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing."
+msgstr "Comportement normal de Kenshi : élargit le corps avec la force, la forge d'armes et la forge d'armures."
+
+msgid "Turns off skill-driven muscle bulk completely (neutral build)."
+msgstr "Désactive complètement le volume musculaire lié aux compétences (corpulence neutre)."
+
+msgid "Locks muscle bulk at the slider value below, regardless of skills."
+msgstr "Fixe le volume musculaire à la valeur du curseur ci-dessous, quelles que soient les compétences."

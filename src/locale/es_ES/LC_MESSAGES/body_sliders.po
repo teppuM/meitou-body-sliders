@@ -102,3 +102,48 @@ msgstr "Mandíbula / mejillas"
 
 msgid "Hands & Feet"
 msgstr "Manos y pies"
+
+msgid "Muscle Overrides"
+msgstr "Anulación muscular"
+
+msgid "Override how skills and strength change muscle lines and bulk."
+msgstr "Anula cómo las habilidades y la fuerza cambian la definición y el volumen muscular."
+
+msgid "Muscle Definition"
+msgstr "Definición muscular"
+
+msgid "Definition Level"
+msgstr "Nivel de definición"
+
+msgid "Muscle Bulk"
+msgstr "Volumen muscular"
+
+msgid "Bulk Level"
+msgstr "Nivel de volumen"
+
+msgid "From Skills"
+msgstr "Según habilidades"
+
+msgid "Off"
+msgstr "Desactivado"
+
+msgid "Custom"
+msgstr "Personalizado"
+
+msgid "Normal Kenshi behavior: increases with Athletics, Swimming, Dexterity, and Martial Arts."
+msgstr "Comportamiento normal de Kenshi: aumenta con atletismo, natación, destreza y artes marciales."
+
+msgid "Turns off skill-driven muscle definition completely."
+msgstr "Desactiva por completo la definición muscular basada en habilidades."
+
+msgid "Locks muscle definition at the slider value below, regardless of skills."
+msgstr "Fija la definición muscular al valor del control de abajo, sin importar las habilidades."
+
+msgid "Normal Kenshi behavior: widens the body with Strength, Weapon Smithing, and Armour Smithing."
+msgstr "Comportamiento normal de Kenshi: ensancha el cuerpo con la fuerza, la forja de armas y la forja de armaduras."
+
+msgid "Turns off skill-driven muscle bulk completely (neutral build)."
+msgstr "Desactiva por completo el volumen muscular basado en habilidades (complexión neutra)."
+
+msgid "Locks muscle bulk at the slider value below, regardless of skills."
+msgstr "Fija el volumen muscular al valor del control de abajo, sin importar las habilidades."

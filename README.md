@@ -1,3 +1,5 @@
+> **Moved:** Body Sliders now lives in the shared [Kenshi Mods by Jame](https://github.com/teppuM/Kenshi-Mods-by-Jame/tree/main/body-sliders) repository. Please report new issues on the [shared issue tracker](https://github.com/teppuM/Kenshi-Mods-by-Jame/issues) and find future releases on the [shared releases page](https://github.com/teppuM/Kenshi-Mods-by-Jame/releases).
+
 # Body Sliders
 
 A code mod for [MeitouClient](https://meitou.kenshi.wiki) that adds body shape sliders to the character editor's Body tab, at character creation and at plastic surgeons. Nothing else is added to the interface. Shapes range from slimmer to much heavier on any humanoid character, and worn clothing and armor follow the shape.
